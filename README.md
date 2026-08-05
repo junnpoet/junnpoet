@@ -1,6 +1,6 @@
 # Hi, I'm Juan 👋
 
-☄️ **Virtuality ↔ Reality** | 🪷 **_It is only with the heart that one can see rightly; what is essential is invisible to the eye._**
+☄️ **Virtuality ↔ Reality** | 🦊 **_Essential is invisible to the eye._**
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=openjdk&logoColor=white)
