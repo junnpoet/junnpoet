@@ -16,6 +16,8 @@
 
 ## Current Projects
 
+- **[MyMDB](https://github.com/junnpoet/mymdb)** — Fast, lightweight Android & Linux Desktop viewer for EMDB movie/TV collections synced via Google Drive, built with .NET 10, C#, and Avalonia UI.
+
 > *More projects coming soon...* 🚧
 
 ## Connect
