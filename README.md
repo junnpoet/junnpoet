@@ -4,6 +4,7 @@
 
 ## Current Projects
 
+- **[turnitout 📝](https://github.com/junnpoet/turnitout)** — Local, privacy-first AI writing detection engine and Turnitin-style web viewer for Spanish documents.
 - **[MyMDB 🎬](https://github.com/junnpoet/mymdb)** — Fast, lightweight Android & Linux Desktop viewer for EMDB movie/TV collections synced via Google Drive, built with .NET 10, C#, and Avalonia UI.
 
 ## Connect
